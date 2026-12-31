@@ -1,0 +1,74 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  background-color: #d9ecff;
+  transition: background-color 0.3s ease;
+}
+
+body.x-turn {
+  background-color: #ff9999; /* X is red */
+}
+
+body.o-turn {
+  background-color: #8ec5ff; /* O is blue */
+}
+
+h1 {
+  margin: 12px 0 24px;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 5px;
+  width: max-content;
+  margin: 0 auto;
+}
+
+.square {
+  width: 120px;
+  height: 120px;
+  border: 1px solid #d3d3d3;
+  background-color: #f5f5f5;
+  font-size: 60px;
+  font-family: inherit;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.square:hover {
+  background-color: #ffffe0;
+}
+
+.square.x {
+  color: red;
+}
+
+.square.o {
+  color: blue;
+}
+
+#status {
+  margin: 24px 0 16px;
+}
+
+#restartButton {
+  height: 40px;
+  width: 150px;
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 40px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#restartButton:hover {
+  background-color: black;
+  color: white;
+}
